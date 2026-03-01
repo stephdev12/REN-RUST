@@ -1,0 +1,7 @@
+/target/
+session.db
+session.db-shm
+session.db-wal
+group_settings.json
+Cargo.lock
+rust.log
